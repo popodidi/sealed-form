@@ -1,5 +1,10 @@
 # sealed-form
 
+> **Moved:** this page now lives in the axe repository,
+> [`crates/axe-server/form`](https://github.com/popodidi/axe/tree/main/crates/axe-server/form),
+> served by axe servers at `/form/` and at <https://popodidi.github.io/axe/form/>.
+> This copy stays online for links already sent.
+
 A static page that encrypts form input in the browser to a public key named
 in the link, so the server, the chat and this page's host relay only
 ciphertext. Any tool that can sign a form spec and decrypt the reply can use
